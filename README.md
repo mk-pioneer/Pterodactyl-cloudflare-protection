@@ -1,5 +1,11 @@
 # 🛡️ Pterodactyl Panel Behind Cloudflare
 
+<p align="center">
+  <img src="https://images.ctfassets.net/slt3lc6tev37/2KfOnCxEoRIFcSZjL5r6BY/768f898d3af1bb682823bc10e521a8a7/Cloudflare-logo.png" alt="Cloudflare" height="80">
+  &nbsp;&nbsp;<b>×</b>&nbsp;&nbsp;
+  <img src="https://avatars.githubusercontent.com/u/16179146?s=280&v=4" alt="Pterodactyl" height="80">
+</p>
+
 A step-by-step guide to hiding your Pterodactyl Panel's origin server behind Cloudflare's proxy, using a Full (Strict) SSL setup, an Origin Certificate, and Authenticated Origin Pulls.
 
 ![Platform](https://img.shields.io/badge/platform-Linux-blue)
@@ -26,16 +32,30 @@ By default, anyone can find the real IP of your panel and attack it directly. Th
 - Root or sudo access to the panel server
 - nginx and PHP-FPM
 
-**Tested operating systems**
+### Supported operating systems (Panel & Wings)
 
-| OS | Versions |
-| --- | --- |
-| Ubuntu | 20.04, 22.04, 24.04 |
-| Debian | 10, 11, 12 |
-| Rocky Linux | 8, 9 |
-| AlmaLinux | 8, 9 |
+| Operating System | Version | Supported          | PHP Version |
+| ---------------- | ------- | ------------------ | ----------- |
+| Ubuntu           | 14.04   | :red_circle:       |             |
+|                  | 16.04   | :red_circle: \*    |             |
+|                  | 18.04   | :red_circle: \*    |             |
+|                  | 20.04   | :white_check_mark: | 8.3         |
+|                  | 22.04   | :white_check_mark: | 8.3         |
+|                  | 24.04   | :white_check_mark: | 8.3         |
+| Debian           | 8       | :red_circle: \*    |             |
+|                  | 9       | :red_circle: \*    |             |
+|                  | 10      | :white_check_mark: | 8.3         |
+|                  | 11      | :white_check_mark: | 8.3         |
+|                  | 12      | :white_check_mark: | 8.3         |
+| CentOS           | 6       | :red_circle:       |             |
+|                  | 7       | :red_circle: \*    |             |
+|                  | 8       | :red_circle: \*    |             |
+| Rocky Linux      | 8       | :white_check_mark: | 8.3         |
+|                  | 9       | :white_check_mark: | 8.3         |
+| AlmaLinux        | 8       | :white_check_mark: | 8.3         |
+|                  | 9       | :white_check_mark: | 8.3         |
 
-Older releases (Ubuntu ≤ 18.04, Debian ≤ 9, CentOS) are no longer supported by Pterodactyl.
+_\* Marks a release that was supported in earlier versions but has since been dropped._
 
 ---
 
